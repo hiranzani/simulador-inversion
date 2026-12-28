@@ -7,3 +7,5 @@ Aplicación web para comparar qué caminos pavimentar en El Salvador y a cuánta
 - Demostración con datos públicos. No es un producto oficial del Gobierno de El Salvador.
 
 Fuentes: OpenStreetMap (ODbL), HeiGIT, MOP-FOVIAL, MINEDUCYT, Kontur y Censo 2024 del BCR.
+
+Interfaz construida con Calcite Design System 2.13 y ArcGIS Maps SDK for JavaScript 4.31.
